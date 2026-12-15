@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тестова сторінка</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <img src="Logo.png" alt="Логотип проєкту" class="logo-img" />
+        <span class="logo-text">TechShop</span>
+      </a>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <a href="#hero" class="nav-link">Головна</a>
+        <a href="#items" class="nav-link">Каталог</a>
+        <a href="#contacts" class="nav-link">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="hero" class="hero">
+      <div class="container hero-box">
+        <h1 class="hero-title">Базовий макет вебсторінки</h1>
+        <p class="hero-subtitle">
+          Приклад структури з шапкою, банером і картками
+        </p>
+        <a href="#items" class="btn">Переглянути елементи</a>
+      </div>
+    </section <section id="items" class="section">
+    <div class="container">
+      <h2 class="section-title">Основні позиції</h2>
+
+      <div class="cards-grid">
+        <article class="card">
+          <h3 class="card-title">Позиція №1</h3>
+          <p class="card-text">Короткий опис товару або послуги для демонстрації макета.</p>
+          <span class="card-price">450 грн</span>
+        </article>
+
+        <article class="card">
+          <h3 class="card-title">Позиція №2</h3>
+          <p class="card-text">Короткий опис товару або послуги з базовими відступами та сіткою.</p>
+          <span class="card-price">720 грн</span>
+        </article>
+
+        <article class="card">
+          <h3 class="card-title">Позиція №3</h3>
+          <p class="card-text">Короткий опис третьої картки для перевірки адаптивності.</p>
+          <span class="card-price">990 грн</span>
+        </article>
+      </div>
+    </div>
+    </section>
+
+    <section class="location">
+      <h2 class="location__title">Як нас знайти</h2>
+      <iframe class="location__map"
+        src="https://www.google.com/maps/d/u/0/embed?mid=1ppbrTm-aGe6O6XLqf8p35z-dgd9-NPc&ehbc=2E312F&noprof=1"
+        title="Карта розташування" loading="lazy">
+      </iframe>
+    </section>
+
+    <section class="video-block">
+      <h2 class="video-block__title">Граю в сніжки з собацюрою</h2>
+      <div class="video-block__frame">
+        <iframe class="video-block__player" src="https://www.youtube.com/embed/7S6y4GiHxP4"
+          title="Граю в сніжки з собацюрою — YouTube"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="audio-block">
+      <h2 class="audio-block__title">Просто треку</h2>
+      <div class="audio-block__box">
+        <audio class="audio-block__player" controls preload="metadata">
+          <source src="track.mp3" type="audio/mpeg">
+          Браузер не підтримує відтворення аудіо.
+        </audio>
+      </div>
+    </section>
+
+    <section class="informer-block">
+      <h2 class="informer-block__title">Інформер курсів валют від мінфін</h2>
+      <div class="informer-block__panel">
+        <div class="informer-block__widget">
+          <!-- Minfin.com.ua currency informer 350x120 white-->
+          <div id="minfin-informer-m1Fn-currency">Завантажуємо <a href="https://minfin.com.ua/ua/currency/"
+              target="_blank">курси валют</a> від minfin.com.ua</a></div>
+          <script>
+            var iframe = '<ifra' + 'me width="350" height="120" fram' + 'eborder="0" src="https://informer.minfin.com.ua/ua/gen/course/?color=white" vspace="0" scrolling="no" hspace="0" allowtransparency="true"style="width:350px;height:120px;ove' + 'rflow:hidden;"></iframe>';
+            var cl = 'minfin-informer-m1Fn-currency';
+            document.getElementById(cl).innerHTML = iframe;
+          </script>
+          <noscript><img src="https://informer.minfin.com.ua/gen/img.png" width="1" height="1"
+              alt="minfin.com.ua: курси валют" title="Курс валют" border="0" /></noscript>
+          <!-- Minfin.com.ua currency informer 350x120 white-->
+        </div>
+      </div>
+    </section>
+
+    <div class="informer-block__widget informer-block__widget--links">
+      <div class="quick-widget">
+        <span class="quick-widget__title">Віджет з посиланнями на соцмережі</span>
+        <div class="quick-widget__list">
+          <a class="quick-widget__btn" href="https://minfin.com.ua/ua/currency/" target="_blank" rel="noopener noreferrer">Курси Мінфін</a>
+          <a class="quick-widget__btn" href="https://www.youtube.com/watch?v=7S6y4GiHxP4" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a class="quick-widget__btn" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Карти</a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <div class="container footer-inner">
+    <p class="footer-title">Контакти</p>
+    <div class="footer-contacts">
+      <a href="tel:+380979235933" class="footer-link">+380979235933</a>
+      <a href="mailto:dmitiylipovchenko@gmail.com" class="footer-link">dmitiylipovchenko@gmail.com</a>
+    </div>
+  </div>
+</body>
+
+</html>
