@@ -107,16 +107,44 @@
       </div>
     </section>
 
-    <div class="informer-block__widget informer-block__widget--links">
-      <div class="quick-widget">
-        <span class="quick-widget__title">Віджет з посиланнями на соцмережі</span>
-        <div class="quick-widget__list">
-          <a class="quick-widget__btn" href="https://minfin.com.ua/ua/currency/" target="_blank" rel="noopener noreferrer">Курси Мінфін</a>
-          <a class="quick-widget__btn" href="https://www.youtube.com/watch?v=7S6y4GiHxP4" target="_blank" rel="noopener noreferrer">YouTube</a>
-          <a class="quick-widget__btn" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Карти</a>
-        </div>
+    <section class="weather-widget">
+  <h2 class="weather-widget__title">Віджет погоди</h2>
+  <div class="weather-widget__panel">
+    <div class="weather-widget__item">
+      <!-- Meteofor Weather Widget: Start -->
+      <script src="https://meteofor.com.ua/pq/widget/6b21d0beb665ff407b8c3c27/" defer></script>
+      <style>
+      .wthr-6b21d0beb665ff407b8c3c27 {all: initial;display: block;box-sizing: border-box;font-family: Helvetica, Arial, system-ui, sans-serif;font-size: 14px;line-height: 1.4;color: #000;background-color: #fff;}
+      .wthr-6b21d0beb665ff407b8c3c27 *,.wthr-6b21d0beb665ff407b8c3c27 *::before,.wthr-6b21d0beb665ff407b8c3c27 *::after {box-sizing: inherit;line-height: inherit;}
+      .wthr-6b21d0beb665ff407b8c3c27-theme-dark {background-color: #000;color: #fff;}
+      @media (prefers-color-scheme: dark) {.wthr-6b21d0beb665ff407b8c3c27-theme-auto {background-color: #000;color: #fff;}}
+      .wthr-6b21d0beb665ff407b8c3c27 a,.wthr-6b21d0beb665ff407b8c3c27 a:hover,.wthr-6b21d0beb665ff407b8c3c27 a:active,.wthr-6b21d0beb665ff407b8c3c27 a:visited {color: inherit;text-decoration: none;cursor: pointer;}
+      .wthr-6b21d0beb665ff407b8c3c27 img {display: block;max-width: none;height: auto;border: 0;}
+      .wthr-6b21d0beb665ff407b8c3c27 svg {--ib-svg-color: currentColor;}
+      .wthr-6b21d0beb665ff407b8c3c27-h {padding: 10px;}
+      .wthr-6b21d0beb665ff407b8c3c27-f {display: flex;align-items: center;flex-wrap: wrap;padding: 0 10px 10px 10px;gap: 3px;}
+      .wthr-6b21d0beb665ff407b8c3c27-fl {display: inline-flex;align-items: center;gap: 5px;font-size: 12px;line-height: 1;}
+      </style>
+      <div class="wthr-6b21d0beb665ff407b8c3c27 wthr-6b21d0beb665ff407b8c3c27-theme-light" style="width: 100%; border-radius: 10px; display: flex; flex-direction: column; justify-content: space-between; min-height: 177px;">
+          <div class="wthr-6b21d0beb665ff407b8c3c27-h">
+              <div style="margin-bottom:5px">&nbsp;</div>
+              <a href="https://meteofor.com.ua/weather-cherkasy-4956/" title="Погода у Черкасах" style="font-size: 14px; font-weight: 700;" target="_blank" rel="noopener">
+                  Черкаси
+              </a>
+          </div>
+          <div class="wthr-6b21d0beb665ff407b8c3c27-f">
+              <a class="wthr-6b21d0beb665ff407b8c3c27-fl" style="color: #ff2b00;" href="https://meteofor.com.ua/weather-cherkasy-4956/month/" title="Погода у Черкасах на місяць" target="_blank" rel="noopener">
+                  Погода на місяць<svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5.67 4.998q0 .123-.047.234a.6.6 0 0 1-.146.2l-4.354 4.26a.54.54 0 0 1-.404.17.58.58 0 0 1-.51-.288.56.56 0 0 1-.076-.293q0-.234.176-.41l3.96-3.873L.31 1.125a.56.56 0 0 1-.176-.41q0-.17.076-.299a.576.576 0 0 1 .51-.281.54.54 0 0 1 .404.17l4.354 4.26q.1.093.146.205.047.105.047.228" fill="#ff2b00"></path></svg>
+              </a>
+              <a href="https://meteofor.com.ua/" title="Погода" target="_blank" rel="noopener">
+                  <img width="57" height="13" src="data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iaWItbG9nbyIgd2lkdGg9IjU3IiBoZWlnaHQ9IjEzIiB2aWV3Qm94PSIwIDAgNTcgMTMiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPjpyb290ey0taWItc3ZnLWNvbG9yOiMwMDA7fTwvc3R5bGU+PHBhdGggZD0iTTE3LjA3MiAxMi4zMzIgMTEuMTUuODc0IDcuNjcyIDUuNjggNC4xMTEuODc0IDIuNDM4IDMuNzkyIDcuNjczIDEwLjFsMy4wOS00LjE2MyA1LjkyMyA2LjY1Mi4zODYtLjI1OFoiIGZpbGw9IiNGRjJDMDIiLz48cGF0aCBkPSJNMi4yMTcgMTAuMTAxYzEuMDMgMCAxLjg4OS0uODU4IDEuODg5LTEuODg4IDAtMS4wNzMtLjg1OS0xLjkzMi0xLjg4OS0xLjkzMmExLjkyMyAxLjkyMyAwIDAgMC0xLjkzIDEuOTMyYzAgMS4wMy44NTggMS44ODggMS45MyAxLjg4OFoiIGZpbGw9IiNGQTAiLz48cGF0aCBkPSJNNDguODggMy40NWMtMS43NiAwLTMuMTc3IDEuMTU5LTMuMTc3IDMuMTc2IDAgMi4wMTcgMS40MTYgMy4xNzYgMy4xNzYgMy4xNzYgMS43NiAwIDMuMjE5LTEuMTU5IDMuMjE5LTMuMTc2IDAtMi4wMTctMS40Ni0zLjE3Ni0zLjIxOS0zLjE3NlptMCA0Ljk3OGMtLjk0NSAwLTEuNzE4LS41NTgtMS43MTgtMS44MDIgMC0xLjI0NS43NzMtMS44NDYgMS43MTctMS44NDYuOTQ0IDAgMS43MTcuNjAxIDEuNzE3IDEuODQ2IDAgMS4yNDQtLjc3MyAxLjgwMi0xLjcxNyAxLjgwMlptNi42MDYtNC45MzRoLS41MDljLTEuNCAwLTIuMTY0LjgzMi0yLjE2NCAyLjEzMlY5Ljc1aDEuNDA1VjUuNjdjMC0uNDQ3LjMzNC0uODA2Ljc1OS0uODA2aC42OGwtLjE3LTEuMzdaTTQ1LjExMyAxLjg3N2guMzg3bC0uMTcyLTEuNDdoLS4yMTVjLTEuOTc2IDAtMi45MjIgMS41MTMtMi45MjIgMy4zM3YuMDQzbC0xLjE2LjA4N3YxLjE2OGgxLjE2VjkuNzVoMS40NjFWNS4wMzVINDUuNVYzLjQ3OGwtMS44NDguMTczYzAtLjk1Mi4zNDQtMS43NzQgMS40NjEtMS43NzRaTTMwLjcxIDMuNDVjLTEuODAzIDAtMy4wOSAxLjE1OS0zLjA5IDMuMTc2IDAgMi4wMTcgMS4zMyAzLjE3NiAzLjA5IDMuMTc2IDEuMjQ0IDAgMi4yMzEtLjU1OCAyLjkxOC0xLjYzMWwtLjk0NC0uNjQ0Yy0uNTE1LjYwMS0xLjA3My45MDEtMS45NzUuOTAxLS43NTMgMC0xLjM4Ni0uMzktMS41NzQtMS4yNDRIMzMuOGMuMDQyLS4xMjkuMDQyLS4zODYuMDQyLS41NTggMC0yLjAxNy0xLjMzLTMuMTc2LTMuMTMzLTMuMTc2Wm0wIDEuMzNjLjczIDAgMS4zMi4zNjggMS41MTcgMS4xOTRsLTMuMTI0LjI2Yy4xMzUtMS4wMS44MDItMS40NTQgMS42MDYtMS40NTRabS01LjU4OC0yLjc0OWgtMS4zNzNsLS4wODYgMS42NzMtMS4xMTYuMDg1djEuMTU4aDEuMTE2djIuNTNjMCAxLjI0NC44NTggMi4yNzMgMi4yNzQgMi4yNzMuMyAwIC43My0uMDQzLjk4Ny0uMTI5bC0uMTcxLTEuNDE1Yy0uMjE1LjA0My0uNDMuMDg2LS44MTYuMDg2LS40MyAwLS44MTUtLjM0My0uODE1LS43NzJWNC45NDdoMS44ODhWMy40MDNsLTEuODg4LjE3MlYyLjAzMVptMTIuNDkgMS40MTljLTEuNzYgMC0zLjE3NiAxLjE1OS0zLjE3NiAzLjE3NiAwIDIuMDE3IDEuNDE2IDMuMTc2IDMuMTc2IDMuMTc2IDEuNzYgMCAzLjIxOS0xLjE1OSAzLjIxOS0zLjE3NiAwLTIuMDE3LTEuNDYtMy4xNzYtMy4yMi0zLjE3NlptMCA0Ljk3OGMtLjk0NSAwLTEuNzE3LS41NTgtMS43MTctMS44MDIgMC0xLjI0NS43NzMtMS44NDYgMS43MTctMS44NDYuOTQ0IDAgMS43MTYuNjAxIDEuNzE2IDEuODQ2IDAgMS4yNDQtLjc3MiAxLjgwMi0xLjcxNiAxLjgwMlpNMTguOTM0IDMuNDVjLTEuODAzIDAtMy4wOSAxLjE1OS0zLjA5IDMuMTc2IDAgMi4wMTcgMS4zMyAzLjE3NiAzLjA5IDMuMTc2IDEuMjQ0IDAgMi4yMzItLjU1OCAyLjkxOC0xLjYzMWwtLjk0NC0uNjQ0Yy0uNTE1LjYwMS0xLjA3My45MDEtMS45NzQuOTAxLS43NTQgMC0xLjM4Ny0uMzktMS41NzQtMS4yNDRoNC42NjRjLjA0My0uMTI5LjA0My0uMzg2LjA0My0uNTU4IDAtMi4wMTctMS4zMy0zLjE3Ni0zLjEzMy0zLjE3NlptMCAxLjMzYy43MyAwIDEuMzIuMzY4IDEuNTE3IDEuMTk0bC0zLjEyMy4yNmMuMTM1LTEuMDEuODAyLTEuNDU0IDEuNjA2LTEuNDU0WiIgZmlsbD0idmFyKC0taWItc3ZnLWNvbG9yKSIvPjwvc3ZnPg==" alt="Meteofor"/>
+              </a>
+          </div>
       </div>
+      <!-- Meteofor Weather Widget: End -->
     </div>
+  </div>
+</section>
 
   </main>
 
